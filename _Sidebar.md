@@ -1,2 +1,0 @@
-* DMatrix
-* ArrayFire-D
